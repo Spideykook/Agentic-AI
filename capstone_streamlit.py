@@ -390,8 +390,6 @@ if "thread_id" not in st.session_state:
 # ── Sidebar ───────────────────────────────────────────────────
 with st.sidebar:
     st.title("🤖 Course Assistant")
-    st.markdown("**Agentic AI Hands-On Course**")
-    st.markdown("*Dr. Kanthi Kiran Sirra — 2026*")
     st.divider()
     st.markdown("**Topics Covered:**")
     for t in [
